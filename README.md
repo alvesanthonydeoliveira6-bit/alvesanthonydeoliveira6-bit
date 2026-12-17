@@ -23,4 +23,8 @@ Começando agora na progmação, trabalhando no meu quarto
 <img width="50" height="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/arduino/arduino-original-wordmark.svg" />
 
 </div>
-          
+
+##
+
+          ### Projetos em Destaque
+* **[Ego-IA](https://github.com/alvesanthonydeoliveira6-bit/Ego-IA)** — Minha inteligencia artificial completamente progamada em python.
