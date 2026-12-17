@@ -1,16 +1,14 @@
-## Hi there 👋
+### Oi eu sou Anthony  ^ U ^
+Começando agora na progmação, trabalhando no meu quarto
 
-<!--
-**alvesanthonydeoliveira6-bit/alvesanthonydeoliveira6-bit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+-🧠 **Ainda novo**, mas já na progamação.
 
-Here are some ideas to get you started:
+-🎹 Sou apaixonado por ***piano***.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+-💻 Atualmente focado em:
+
+<div display="inline">
+  
+<img width="50" height="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />  
+<img width="50" height="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" />   
+</div>
