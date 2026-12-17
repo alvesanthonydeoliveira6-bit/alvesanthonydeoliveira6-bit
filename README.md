@@ -12,3 +12,6 @@ Começando agora na progmação, trabalhando no meu quarto
 <img width="50" height="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />  
 <img width="50" height="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" />   
 </div>
+ 
+##
+
