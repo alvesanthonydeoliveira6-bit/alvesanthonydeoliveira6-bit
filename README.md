@@ -35,6 +35,6 @@ Começando agora na progmação, trabalhando no meu quarto
 ##
 
 ### Projetos em Destaque
-* **[Ego-IA](https://github.com/alvesanthonydeoliveira6-bit/Ego-IA)** — Minha inteligencia artificial completamente progamada em python.
+* **[Ego-IA](https://ego-ia-gtgisjadmkbvvuygqqisad.streamlit.app/)** — Minha inteligencia artificial completamente progamada em python.
 </a>
 
